@@ -1,55 +1,57 @@
-# 🛡️ CyberBrief — SOC — Monday, 30 November 2026
+# 🛡️ CyberBrief — Net+ — Wednesday, 02 December 2026
 
 *Your daily security briefing, ranked by real-world urgency (KEV → EPSS → CVSS), explained for humans.*
 
-*Today's focus: active exploitation, incident response, and threat activity.*
+*Today's focus: network infrastructure — a lighter refresh day.*
 
 ## 🔥 Top stories
 
-### 1. ⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle
-*The Hacker News* — [read more](https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html)
+### 1. CISA orders federal agencies to patch HFS servers by Thursday
+*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/)
 
-A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years. Others survived previous fixes. Criminals are selling access to corporate
-
-> 📋 **ISO 27001:** A.8.7 Protection against malware, A.8.8 Management of technical vulnerabilities
-
-### 2. Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic
-*The Hacker News* — [read more](https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html)
-
-A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. "An Erlang/OTP TLS client configured with full server authentication completes a
-
-> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.17 Authentication information
-
-### 3. Boston Scientific Data Breach Exposes 177,000 People
-*SecurityWeek* — [read more](https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/)
-
-The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack.
-
-> 📋 **ISO 27001:** A.6.3 Awareness, education and training, A.5.34 Privacy and protection of PII
-
-### 4. Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry
-*The Hacker News* — [read more](https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html)
-
-RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an
-
-### 5. Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted
-*SecurityWeek* — [read more](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/)
-
-The incident is under investigation with the White House’s National Security Council and Homeland Security Council.
-
-> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.23 Cloud services security
-
-### 6. Hackers exploit critical WordPress WP Rocket flaw to breach sites
-*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/)
-
-Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites.
+The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild.
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
 
-### 7. ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks
-*The Hacker News* — [read more](https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html)
+### 2. Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution
+*The Hacker News* — [read more](https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html)
 
-China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. "The platform and related projects have been permanently removed from open source communities such as GitHub," ThreatBook said in a
+Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more
+
+> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
+
+### 3. easyDNS Data Breach Impacts Customer Information
+*SecurityWeek* — [read more](https://www.securityweek.com/easydns-data-breach-impacts-customer-information/)
+
+The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes.
+
+> 📋 **ISO 27001:** A.5.34 Privacy and protection of PII, A.5.23 Cloud services security
+
+### 4. Fake 2FA and AI apps on Microsoft Store hide backdoors
+*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/)
+
+Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November.
+
+> 📋 **ISO 27001:** A.8.7 Protection against malware, A.5.17 Authentication information
+
+### 5. Japan's largest power company JERA hacked, operations unaffected
+*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/)
+
+JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data.
+
+> 📋 **ISO 27001:** A.5.34 Privacy and protection of PII
+
+### 6. Critical WordPress WP Rocket Vulnerability Exploited Days After Patching
+*SecurityWeek* — [read more](https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/)
+
+Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution.
+
+> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
+
+### 7. Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot
+*The Hacker News* — [read more](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html)
+
+AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
 
@@ -64,11 +66,11 @@ There are many reasons why someone would obfuscate backdoors. Few of them are "g
 
 | CVE | Why it ranks | CVSS | EPSS | Exploited? |
 |-----|--------------|------|------|------------|
+| **CVE-2026-129243** | OSGeo GeoServer Incorrect Authorization Vulnerability | 8.8 | 71% | ⚠️ YES (KEV) |
+| **CVE-2026-40217** | BerriAI LiteLLM Unprotected Alternate Channel Vulnerability | – | 83% | ⚠️ YES (KEV) |
+| **CVE-2026-120705** | OSGeo GeoServer XML Injection Vulnerability | 8.6 | 21% | ⚠️ YES (KEV) |
 | **CVE-2026-133968** | Project MONAI MONAI Label Path Traversal Vulnerability | – | 63% | ⚠️ YES (KEV) |
-| **CVE-2024-10441** | Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability | – | 3% | ⚠️ YES (KEV) · ransomware |
-| **CVE-2026-90817** | Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability | – | 38% | ⚠️ YES (KEV) |
-| **CVE-2026-133469** | Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability | – | 33% | ⚠️ YES (KEV) |
-| **CVE-2026-129448** | Apache Roller Deserialization of Untrusted Data Vulnerability | – | 24% | ⚠️ YES (KEV) |
+| **CVE-2026-90436** | Apache Axis Unsafe Reflection Vulnerability | – | 60% | ⚠️ YES (KEV) |
 
 ## 📖 Jargon decoder
 
