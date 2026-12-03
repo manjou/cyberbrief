@@ -4,6 +4,20 @@
 
 *Today's focus: active exploitation, incident response, and threat activity.*
 
+## 🕔 5pm recap
+
+*Didn't get through this morning? Here's the quick version — full detail is still below.*
+
+- **New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation** — The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. [read more](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html)
+- **Lawmakers Probe Data Security at ID Verification Firms** — Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. [read more](https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/)
+- **Osaic Wealth data breach impacts personal info of 3.3 million people** — Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [read more](https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/)
+- **Fake 2FA and AI apps on Microsoft Store hide backdoors** — Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [read more](https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/)
+- **Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction** — Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. [read more](https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html)
+- **When a "significant" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)** — Over the past couple of months, we&#x27ve seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers &#xe2;&#x80;&#x93; whether in the form of identification of vulnerabilities in the Linux kernel&#x5b;1&#x5d;, discovery of new exploitation vectors for vulnerabilities in PHP&#x5b;2&#x5d;, or &#xe2;&#x80;&#x93; somewhat outside of the realm of cyber security, though not entirely unrelated to it &#xe2;&#x80;&#x93; the recent proof of the…. [read more](https://isc.sans.edu/diary/rss/33562)
+- **Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes** — Microsoft has disclosed details of a "rapid, adaptive intrusion" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. [read more](https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html)
+- **Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million** — A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted. [read more](https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/)
+- 5 CVEs flagged today (5 in active-exploitation KEV) — top: CVE-2026-129243 (– CVSS, 71% EPSS)
+
 ## 🔥 Top stories
 
 ### 1. New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation
