@@ -4,6 +4,20 @@
 
 *Today's focus: breaches, regulation, and compliance impact.*
 
+## 🕔 5pm recap
+
+*Didn't get through this morning? Here's the quick version — full detail is still below.*
+
+- **DoorDash discloses data breach caused by AI-powered cyberattack** — DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [read more](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)
+- **Port of Rotterdam Authority discloses data breach after cyberattack** — The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [read more](https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/)
+- **Critical vBulletin flaw lets attackers run commands without logging in** — A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [read more](https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/)
+- **Patches Take Weeks, Here's What to Do Until Then** — When a new vulnerability comes out, most teams wait for the patch. [read more](https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html)
+- **Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution** — A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. [read more](https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html)
+- **Osaic Wealth data breach impacts personal info of 3.3 million people** — Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [read more](https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/)
+- **UK announces ransomware payment ban for public sector orgs** — The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [read more](https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/)
+- **Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication** — JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. [read more](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html)
+- 5 CVEs flagged today (5 in active-exploitation KEV) — top: CVE-2026-129243 (– CVSS, 71% EPSS)
+
 ## 🔥 Top stories
 
 ### 1. DoorDash discloses data breach caused by AI-powered cyberattack
