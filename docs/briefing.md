@@ -1,66 +1,66 @@
-# 🛡️ CyberBrief — GRC — Tuesday, 08 December 2026
+# 🛡️ CyberBrief — Net+ — Wednesday, 09 December 2026
 
 *Your daily security briefing, ranked by real-world urgency (KEV → EPSS → CVSS), explained for humans.*
 
-*Today's focus: breaches, regulation, and compliance impact.*
+*Today's focus: network infrastructure — a lighter refresh day.*
 
 ## 🔥 Top stories
 
-### 1. CISA orders feds to mitigate exploited Exchange flaw by Thursday
-*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/)
+### 1. Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure
+*The Hacker News* — [read more](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html)
 
-The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw.
+A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core
 
-> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
+> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.23 Cloud services security
 
-### 2. Australia Post discloses data breach affecting 5 million customers
-*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/)
+### 2. NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks
+*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/)
 
-Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees.
-
-> 📋 **ISO 27001:** A.5.34 Privacy and protection of PII, A.8.2 Privileged access rights
-
-### 3. 274 Million Emails Potentially Impacted by DoorDash Data Breach
-*SecurityWeek* — [read more](https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/)
-
-A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash.
-
-> 📋 **ISO 27001:** A.5.34 Privacy and protection of PII
-
-### 4. NRG Energy discloses data breach exposing customer information
-*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/)
-
-Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers.
-
-> 📋 **ISO 27001:** A.5.34 Privacy and protection of PII
-
-### 5. 5 AI Attacks of 2026: What to Test on Your Website Now
-*The Hacker News* — [read more](https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html)
-
-TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes. Start your 30-day free trial → The systems in these attacks were familiar:
+A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals.
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
 
-### 6. CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts
-*The Hacker News* — [read more](https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html)
+### 3. Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login
+*The Hacker News* — [read more](https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html)
 
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server. "Microsoft Exchange Server
+Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud
+
+> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.23 Cloud services security
+
+### 4. Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day
+*Krebs on Security* — [read more](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
+
+Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.
+
+> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.23 Cloud services security
+
+### 5. Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE
+*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/)
+
+A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations.
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
 
-### 7. New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available
-*The Hacker News* — [read more](https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html)
+### 6. IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers
+*The Hacker News* — [read more](https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html)
 
-Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects
+A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in. Microsoft fixed the flaw, tracked as
+
+> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.34 Privacy and protection of PII
+
+### 7. NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)
+*SANS ISC* — [read more](https://isc.sans.edu/diary/rss/33592)
+
+EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.&#xd;
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
 
-### 8. DoorDash hack allegedly exposed 274 million email addresses
-*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/)
+### 8. Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request
+*The Hacker News* — [read more](https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html)
 
-Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week.
+A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers have since published full technical
 
-> 📋 **ISO 27001:** A.5.34 Privacy and protection of PII
+> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
 
 ## 🚨 CVEs that matter today
 
@@ -70,15 +70,15 @@ Breach notification service Have I Been Pwned (HIBP) received 274 million unique
 | **CVE-2026-136716** | Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability | – | 55% | ⚠️ YES (KEV) |
 | **CVE-2026-145693** | Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability | 9.3 | 3% | ⚠️ YES (KEV) |
 | **CVE-2026-120705** | OSGeo GeoServer XML Injection Vulnerability | – | 40% | ⚠️ YES (KEV) |
-| **CVE-2026-129243** | OSGeo GeoServer Incorrect Authorization Vulnerability | – | 39% | ⚠️ YES (KEV) |
+| **CVE-2026-103406** | Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability | – | 2% | ⚠️ YES (KEV) |
 
 ## 📖 Jargon decoder
 
-- **KEV** — CISA's Known Exploited Vulnerabilities catalog — CVEs confirmed to be abused by attackers in the real world. If it's in KEV, patching it jumps to the top of the list.
 - **CVSS** — Common Vulnerability Scoring System — rates how bad a vulnerability *could* be (0-10). High CVSS does not mean anyone is actually exploiting it.
 - **CVE** — Common Vulnerabilities and Exposures — the global ID system for security flaws, e.g. CVE-2026-12345.
 - **RCE** — Remote Code Execution — the worst-case flaw: an attacker runs their own code on your system over the network.
 - **zero-day** — A vulnerability attackers exploit before the vendor has released a patch — defenders start at zero days of warning.
+- **KEV** — CISA's Known Exploited Vulnerabilities catalog — CVEs confirmed to be abused by attackers in the real world. If it's in KEV, patching it jumps to the top of the list.
 - **EPSS** — Exploit Prediction Scoring System — a 0-100% probability that a CVE will be exploited in the next 30 days. Better prioritization signal than CVSS alone.
 
 <sub>Sources unavailable this run: AI explanations (HTTPError)</sub>
