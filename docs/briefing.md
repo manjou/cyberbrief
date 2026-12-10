@@ -1,8 +1,8 @@
-# 🛡️ CyberBrief — Net+ — Wednesday, 09 December 2026
+# 🛡️ CyberBrief — SOC — Thursday, 10 December 2026
 
 *Your daily security briefing, ranked by real-world urgency (KEV → EPSS → CVSS), explained for humans.*
 
-*Today's focus: network infrastructure — a lighter refresh day.*
+*Today's focus: active exploitation, incident response, and threat activity.*
 
 ## 🔥 Top stories
 
@@ -13,52 +13,52 @@ A newly patched critical security flaw impacting classic ASP.NET is already witn
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.23 Cloud services security
 
-### 2. NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks
-*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/)
+### 2. Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation
+*The Hacker News* — [read more](https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html)
 
-A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals.
+A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. "An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated
+
+> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.17 Authentication information
+
+### 3. Microsoft releases emergency patch for new IIS zero-day exploited in attacks
+*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/)
+
+Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks.
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
 
-### 3. Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login
-*The Hacker News* — [read more](https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html)
+### 4. F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability
+*The Hacker News* — [read more](https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html)
 
-Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud
-
-> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.23 Cloud services security
-
-### 4. Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day
-*Krebs on Security* — [read more](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
-
-Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.
+Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. "When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.23 Cloud services security
 
-### 5. Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE
+### 5. Cisco warns of new Secure Email Gateway zero-day exploited in attacks
+*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/)
+
+Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways.
+
+> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.8.20 Networks security
+
+### 6. Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access
+*The Hacker News* — [read more](https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html)
+
+Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to
+
+> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.8.20 Networks security
+
+### 7. Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE
 *BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/)
 
 A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations.
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
 
-### 6. IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers
-*The Hacker News* — [read more](https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html)
-
-A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in. Microsoft fixed the flaw, tracked as
-
-> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.34 Privacy and protection of PII
-
-### 7. NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)
+### 8. NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)
 *SANS ISC* — [read more](https://isc.sans.edu/diary/rss/33592)
 
 EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.&#xd;
-
-> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
-
-### 8. Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request
-*The Hacker News* — [read more](https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html)
-
-A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers have since published full technical
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
 
@@ -66,11 +66,11 @@ A critical vulnerability in classic ASP.NET, the web framework that runs on the 
 
 | CVE | Why it ranks | CVSS | EPSS | Exploited? |
 |-----|--------------|------|------|------------|
+| **CVE-2026-142748** | Microsoft .NET Framework Code Injection Vulnerability | – | 99% | ⚠️ YES (KEV) · ransomware |
 | **CVE-2026-61500** | Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability | – | 55% | ⚠️ YES (KEV) |
 | **CVE-2026-136716** | Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability | – | 55% | ⚠️ YES (KEV) |
-| **CVE-2026-145693** | Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability | 9.3 | 3% | ⚠️ YES (KEV) |
-| **CVE-2026-120705** | OSGeo GeoServer XML Injection Vulnerability | – | 40% | ⚠️ YES (KEV) |
-| **CVE-2026-103406** | Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability | – | 2% | ⚠️ YES (KEV) |
+| **CVE-2026-145717** | F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability | 9.8 | 4% | ⚠️ YES (KEV) |
+| **CVE-2026-147577** | Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability | 9.8 | 1% | ⚠️ YES (KEV) |
 
 ## 📖 Jargon decoder
 
