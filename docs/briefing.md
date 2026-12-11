@@ -1,17 +1,17 @@
-# 🛡️ CyberBrief — SOC — Thursday, 10 December 2026
+# 🛡️ CyberBrief — GRC — Friday, 11 December 2026
 
 *Your daily security briefing, ranked by real-world urgency (KEV → EPSS → CVSS), explained for humans.*
 
-*Today's focus: active exploitation, incident response, and threat activity.*
+*Today's focus: breaches, regulation, and compliance impact.*
 
 ## 🔥 Top stories
 
-### 1. Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure
-*The Hacker News* — [read more](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html)
+### 1. Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability
+*The Hacker News* — [read more](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html)
 
-A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core
+Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. "Successful exploitation requires an affected application to use ASP.NET Forms
 
-> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.23 Cloud services security
+> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
 
 ### 2. Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation
 *The Hacker News* — [read more](https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html)
@@ -20,57 +20,57 @@ A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has c
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.17 Authentication information
 
-### 3. Microsoft releases emergency patch for new IIS zero-day exploited in attacks
+### 3. The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)
+*SANS ISC* — [read more](https://isc.sans.edu/diary/rss/33604)
+
+Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner &#x5b;1&#x5d;. The vulnerability was first disclosed in May 2013, but its CVE entry (CVE-2024-12847, CVSS 3.1 score 9.8) was formally assigned only on 10 January 2025. I wrapped up that diary by reminding everyone to take a moment to ensure their routers are up to date.&#xd;
+
+> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.8.20 Networks security
+
+### 4. SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit
+*The Hacker News* — [read more](https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html)
+
+A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting
+
+> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
+
+### 5. Microsoft releases emergency patch for new IIS zero-day exploited in attacks
 *BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/)
 
 Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks.
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
 
-### 4. F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability
-*The Hacker News* — [read more](https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html)
+### 6. Exposed ransomware server reveals 238 compromised FortiGate firewalls
+*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/)
 
-Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. "When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set
+An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks.
 
-> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.23 Cloud services security
+> 📋 **ISO 27001:** A.8.13 Information backup, A.5.34 Privacy and protection of PII
 
-### 5. Cisco warns of new Secure Email Gateway zero-day exploited in attacks
-*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/)
+### 7. Ryanair data breach at payment provider impacts 500,000 passengers
+*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/)
 
-Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways.
+Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers.
 
-> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.8.20 Networks security
+> 📋 **ISO 27001:** A.5.19 Supplier relationships, A.5.34 Privacy and protection of PII
 
-### 6. Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access
-*The Hacker News* — [read more](https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html)
+### 8. Avant Data Breach Impacts Close to 11 Million People
+*SecurityWeek* — [read more](https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/)
 
-Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to
+With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026.
 
-> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.8.20 Networks security
-
-### 7. Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE
-*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/)
-
-A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations.
-
-> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
-
-### 8. NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)
-*SANS ISC* — [read more](https://isc.sans.edu/diary/rss/33592)
-
-EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.&#xd;
-
-> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
+> 📋 **ISO 27001:** A.5.34 Privacy and protection of PII, A.5.24 Incident management planning
 
 ## 🚨 CVEs that matter today
 
 | CVE | Why it ranks | CVSS | EPSS | Exploited? |
 |-----|--------------|------|------|------------|
-| **CVE-2026-142748** | Microsoft .NET Framework Code Injection Vulnerability | – | 99% | ⚠️ YES (KEV) · ransomware |
+| **CVE-2026-142748** | Microsoft .NET Framework Code Injection Vulnerability | – | 100% | ⚠️ YES (KEV) · ransomware |
 | **CVE-2026-61500** | Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability | – | 55% | ⚠️ YES (KEV) |
 | **CVE-2026-136716** | Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability | – | 55% | ⚠️ YES (KEV) |
-| **CVE-2026-145717** | F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability | 9.8 | 4% | ⚠️ YES (KEV) |
-| **CVE-2026-147577** | Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability | 9.8 | 1% | ⚠️ YES (KEV) |
+| **CVE-2026-147577** | Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability | 9.8 | 4% | ⚠️ YES (KEV) |
+| **CVE-2026-105519** | Microsoft Windows Improper Resolution of Path Equivalence Vulnerability | 8.1 | 9% | ⚠️ YES (KEV) |
 
 ## 📖 Jargon decoder
 
@@ -78,6 +78,7 @@ EDIT: since the full RCE exploit is out, and this can be easily made wormable, w
 - **CVE** — Common Vulnerabilities and Exposures — the global ID system for security flaws, e.g. CVE-2026-12345.
 - **RCE** — Remote Code Execution — the worst-case flaw: an attacker runs their own code on your system over the network.
 - **zero-day** — A vulnerability attackers exploit before the vendor has released a patch — defenders start at zero days of warning.
+- **ransomware** — Malware that encrypts your files and demands payment. Modern gangs also steal data first and threaten to publish it (double extortion).
 - **KEV** — CISA's Known Exploited Vulnerabilities catalog — CVEs confirmed to be abused by attackers in the real world. If it's in KEV, patching it jumps to the top of the list.
 - **EPSS** — Exploit Prediction Scoring System — a 0-100% probability that a CVE will be exploited in the next 30 days. Better prioritization signal than CVSS alone.
 
