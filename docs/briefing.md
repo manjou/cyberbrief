@@ -4,6 +4,20 @@
 
 *Today's focus: network infrastructure — a lighter refresh day.*
 
+## 🕔 5pm recap
+
+*Didn't get through this morning? Here's the quick version — full detail is still below.*
+
+- **Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers** — Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. [read more](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html)
+- **Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack** — An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. [read more](https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html)
+- **Hackers breach Redsys payment gateway, 500,000 credit cards exposed** — Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [read more](https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/)
+- **Trend Micro discloses data breach after NemesIIS attacks** — Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [read more](https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/)
+- **Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown** — An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. [read more](https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html)
+- **Akira ransomware disrupted in global takedown of 300 servers, domains** — An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [read more](https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/)
+- **Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs** — Cybersecurity researchers have identified a software supply chain attack targeting the "bex-co/bex" repository to exfiltrate secrets through GitHub Actions build logs. [read more](https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html)
+- **⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More** — A lot of security advice boils down to checking who sent you something. [read more](https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html)
+- 5 CVEs flagged today (5 in active-exploitation KEV) — top: CVE-2026-142748 (– CVSS, 100% EPSS)
+
 ## 🔥 Top stories
 
 ### 1. Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers
