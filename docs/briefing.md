@@ -4,6 +4,20 @@
 
 *Today's focus: network infrastructure — a lighter refresh day.*
 
+## 🕔 5pm recap
+
+*Didn't get through this morning? Here's the quick version — full detail is still below.*
+
+- **Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers** — Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. [read more](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html)
+- **AI Attack Tools are Making Margin Calls on Tech Debt** — The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. [read more](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
+- **CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day** — The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. [read more](https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/)
+- **CISA warns of critical VMware vCenter Server flaw exploited in attacks** — The U.S. [read more](https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/)
+- **Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack** — An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. [read more](https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html)
+- **CISA: Ransomware gangs now exploiting VMware auth bypass flaw** — Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [read more](https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/)
+- **CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks** — The U.S. [read more](https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html)
+- **Hackers breach Redsys payment gateway, 500,000 credit cards exposed** — Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [read more](https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/)
+- 5 CVEs flagged today (5 in active-exploitation KEV) — top: CVE-2026-142748 (– CVSS, 100% EPSS)
+
 ## 🔥 Top stories
 
 ### 1. Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers
