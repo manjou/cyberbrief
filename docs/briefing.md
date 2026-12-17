@@ -4,6 +4,20 @@
 
 *Today's focus: active exploitation, incident response, and threat activity.*
 
+## 🕔 5pm recap
+
+*Didn't get through this morning? Here's the quick version — full detail is still below.*
+
+- **Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls** — A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. [read more](https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html)
+- **Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching** — A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. [read more](https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html)
+- **Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks** — Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [read more](https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/)
+- **AI Attack Tools are Making Margin Calls on Tech Debt** — The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. [read more](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
+- **US Justice Department confirms cyberattack amid AI hacking wave** — The U.S. [read more](https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/)
+- **24-year-old Oracle24Shell database flaw lets remote hackers run commands** — A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [read more](https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/)
+- **Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data** — Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. [read more](https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html)
+- **CISA warns of critical VMware vCenter Server flaw exploited in attacks** — The U.S. [read more](https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/)
+- 5 CVEs flagged today (5 in active-exploitation KEV) — top: CVE-2026-142748 (– CVSS, 100% EPSS)
+
 ## 🔥 Top stories
 
 ### 1. Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls
