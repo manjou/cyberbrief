@@ -4,6 +4,20 @@
 
 *Today's focus: breaches, regulation, and compliance impact.*
 
+## 🕔 5pm recap
+
+*Didn't get through this morning? Here's the quick version — full detail is still below.*
+
+- **Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching** — A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. [read more](https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html)
+- **US Justice Department confirms cyberattack amid AI hacking wave** — The U.S. [read more](https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/)
+- **Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution** — A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. [read more](https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html)
+- **Deloitte data breach exposed info of nearly 390,000 employees** — Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [read more](https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/)
+- **Booking.com warns of third-party breach exposing ID verification data** — Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [read more](https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/)
+- **PHP fixes two critical RCE flaws in Apache mod_php** — The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [read more](https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/)
+- **Abbott Data Breach Reportedly Impacts 14.5 Million People** — Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. [read more](https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/)
+- **SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability** — SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. [read more](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html)
+- 5 CVEs flagged today (5 in active-exploitation KEV) — top: CVE-2026-142748 (– CVSS, 100% EPSS)
+
 ## 🔥 Top stories
 
 ### 1. Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching
