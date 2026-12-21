@@ -4,6 +4,20 @@
 
 *Today's focus: active exploitation, incident response, and threat activity.*
 
+## 🕔 5pm recap
+
+*Didn't get through this morning? Here's the quick version — full detail is still below.*
+
+- **Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests** — Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. [read more](https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html)
+- **Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer** — Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. [read more](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)
+- **Guitar Center Data Breach Hits Nearly 4.4 Million People** — Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. [read more](https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/)
+- **Konami Data Breach May Affect 2.2 Million Records** — Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. [read more](https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/)
+- **Critical Keycloak flaw reportedly exploited to hijack accounts** — A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [read more](https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/)
+- **Nestlé data breach exposed information of 1 million accounts** — Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [read more](https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/)
+- **European railway operator Eurostar discloses data breach** — Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [read more](https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/)
+- **British Tax Agency Data Breach Impacts 8.5 Million** — HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. [read more](https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/)
+- 5 CVEs flagged today (5 in active-exploitation KEV) — top: CVE-2026-142748 (– CVSS, 100% EPSS)
+
 ## 🔥 Top stories
 
 ### 1. Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests
