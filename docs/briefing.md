@@ -1,98 +1,83 @@
-# 🛡️ CyberBrief — GRC — Friday, 18 December 2026
+# 🛡️ CyberBrief — SOC — Monday, 21 December 2026
 
 *Your daily security briefing, ranked by real-world urgency (KEV → EPSS → CVSS), explained for humans.*
 
-*Today's focus: breaches, regulation, and compliance impact.*
-
-## 🕔 5pm recap
-
-*Didn't get through this morning? Here's the quick version — full detail is still below.*
-
-- **Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching** — A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. [read more](https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html)
-- **US Justice Department confirms cyberattack amid AI hacking wave** — The U.S. [read more](https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/)
-- **Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution** — A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. [read more](https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html)
-- **Deloitte data breach exposed info of nearly 390,000 employees** — Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [read more](https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/)
-- **Booking.com warns of third-party breach exposing ID verification data** — Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [read more](https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/)
-- **PHP fixes two critical RCE flaws in Apache mod_php** — The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [read more](https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/)
-- **Abbott Data Breach Reportedly Impacts 14.5 Million People** — Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. [read more](https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/)
-- **SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability** — SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. [read more](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html)
-- 5 CVEs flagged today (5 in active-exploitation KEV) — top: CVE-2026-142748 (– CVSS, 100% EPSS)
+*Today's focus: active exploitation, incident response, and threat activity.*
 
 ## 🔥 Top stories
 
-### 1. Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching
-*The Hacker News* — [read more](https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html)
+### 1. Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests
+*The Hacker News* — [read more](https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html)
 
-A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability
-
-> 📋 **ISO 27001:** A.8.7 Protection against malware, A.8.8 Management of technical vulnerabilities
-
-### 2. US Justice Department confirms cyberattack amid AI hacking wave
-*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/)
-
-The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability.
-
-> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.34 Privacy and protection of PII
-
-### 3. Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution
-*The Hacker News* — [read more](https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html)
-
-A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart
+Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
 
-### 4. Deloitte data breach exposed info of nearly 390,000 employees
-*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/)
+### 2. Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer
+*The Hacker News* — [read more](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)
 
-Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack.
+Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is
 
-> 📋 **ISO 27001:** A.5.34 Privacy and protection of PII, A.8.2 Privileged access rights
+> 📋 **ISO 27001:** A.8.7 Protection against malware, A.8.8 Management of technical vulnerabilities
 
-### 5. Booking.com warns of third-party breach exposing ID verification data
-*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/)
+### 3. Guitar Center Data Breach Hits Nearly 4.4 Million People
+*SecurityWeek* — [read more](https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/)
 
-Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data.
+Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data.
 
-> 📋 **ISO 27001:** A.5.19 Supplier relationships, A.5.34 Privacy and protection of PII
+> 📋 **ISO 27001:** A.5.34 Privacy and protection of PII, A.5.24 Incident management planning
 
-### 6. PHP fixes two critical RCE flaws in Apache mod_php
-*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/)
+### 4. Konami Data Breach May Affect 2.2 Million Records
+*SecurityWeek* — [read more](https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/)
 
-The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers.
-
-> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.23 Cloud services security
-
-### 7. Abbott Data Breach Reportedly Impacts 14.5 Million People
-*SecurityWeek* — [read more](https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/)
-
-Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences.
+Hackers compromised the Konami Style online service and potentially leaked account data, including personal information.
 
 > 📋 **ISO 27001:** A.5.34 Privacy and protection of PII
 
-### 8. SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability
-*The Hacker News* — [read more](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html)
+### 5. Critical Keycloak flaw reportedly exploited to hijack accounts
+*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/)
 
-SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. "The management console REST API of SonicWall SMA 1000 Series appliances
+A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA).
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.17 Authentication information
+
+### 6. Nestlé data breach exposed information of 1 million accounts
+*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/)
+
+Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts.
+
+> 📋 **ISO 27001:** A.5.34 Privacy and protection of PII
+
+### 7. European railway operator Eurostar discloses data breach
+*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/)
+
+Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers.
+
+> 📋 **ISO 27001:** A.5.34 Privacy and protection of PII
+
+### 8. British Tax Agency Data Breach Impacts 8.5 Million
+*SecurityWeek* — [read more](https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/)
+
+HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch.
+
+> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.34 Privacy and protection of PII
 
 ## 🚨 CVEs that matter today
 
 | CVE | Why it ranks | CVSS | EPSS | Exploited? |
 |-----|--------------|------|------|------------|
 | **CVE-2026-142748** | Microsoft .NET Framework Code Injection Vulnerability | – | 100% | ⚠️ YES (KEV) · ransomware |
+| **CVE-2025-29927** | Vercel Next.js Improper Authorization Vulnerability | – | 100% | ⚠️ YES (KEV) |
 | **CVE-2022-0342** | Zyxel Multiple Firewalls Improper Authentication Vulnerability | – | 100% | ⚠️ YES (KEV) |
-| **CVE-2025-29927** | Vercel Next.js Improper Authorization Vulnerability | – | 99% | ⚠️ YES (KEV) |
-| **CVE-2025-4123** | Grafana Cross-Site Scripting and Open Redirect Vulnerability | – | 99% | ⚠️ YES (KEV) |
 | **CVE-2026-105519** | Microsoft Windows Improper Resolution of Path Equivalence Vulnerability | – | 99% | ⚠️ YES (KEV) |
+| **CVE-2025-4123** | Grafana Cross-Site Scripting and Open Redirect Vulnerability | – | 99% | ⚠️ YES (KEV) |
 
 ## 📖 Jargon decoder
 
-- **CVSS** — Common Vulnerability Scoring System — rates how bad a vulnerability *could* be (0-10). High CVSS does not mean anyone is actually exploiting it.
-- **CVE** — Common Vulnerabilities and Exposures — the global ID system for security flaws, e.g. CVE-2026-12345.
 - **RCE** — Remote Code Execution — the worst-case flaw: an attacker runs their own code on your system over the network.
 - **KEV** — CISA's Known Exploited Vulnerabilities catalog — CVEs confirmed to be abused by attackers in the real world. If it's in KEV, patching it jumps to the top of the list.
 - **EPSS** — Exploit Prediction Scoring System — a 0-100% probability that a CVE will be exploited in the next 30 days. Better prioritization signal than CVSS alone.
+- **CVSS** — Common Vulnerability Scoring System — rates how bad a vulnerability *could* be (0-10). High CVSS does not mean anyone is actually exploiting it.
 
 <sub>Sources unavailable this run: AI explanations (HTTPError)</sub>
 
