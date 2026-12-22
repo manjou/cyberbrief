@@ -4,6 +4,20 @@
 
 *Today's focus: breaches, regulation, and compliance impact.*
 
+## 🕔 5pm recap
+
+*Didn't get through this morning? Here's the quick version — full detail is still below.*
+
+- **Coinbase discloses vendor data breach exposing KYC verification info** — Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [read more](https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/)
+- **1 Million Email Addresses Exposed in Nestle Data Breach** — A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. [read more](https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/)
+- **Nestlé data breach exposed information of 1 million accounts** — Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [read more](https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/)
+- **European railway operator Eurostar discloses data breach** — Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [read more](https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/)
+- **Yazio data breach exposes personal data of 26.5 million users** — Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [read more](https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/)
+- **Quest Diagnostics Data Breach Impacts 2.45 Million People** — Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. [read more](https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/)
+- **1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)** — Being based in Belgium, I&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;m directly affected by the latest "belgian joke": Merely blocking a critical internet resource. [read more](https://isc.sans.edu/diary/rss/33648)
+- **Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer** — Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. [read more](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)
+- 5 CVEs flagged today (5 in active-exploitation KEV) — top: CVE-2026-142748 (– CVSS, 100% EPSS)
+
 ## 🔥 Top stories
 
 ### 1. Coinbase discloses vendor data breach exposing KYC verification info
