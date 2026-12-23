@@ -4,6 +4,20 @@
 
 *Today's focus: network infrastructure — a lighter refresh day.*
 
+## 🕔 5pm recap
+
+*Didn't get through this morning? Here's the quick version — full detail is still below.*
+
+- **ServiceNow warns of AI Platform zero-day exploited in attacks** — ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [read more](https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/)
+- **Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created** — Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. [read more](https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html)
+- **CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day** — The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. [read more](https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/)
+- **Critical Trellix Vulnerabilities Linked to Zero-Day Attacks** — The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. [read more](https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/)
+- **OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access** — OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. [read more](https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html)
+- **Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials** — Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. [read more](https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html)
+- **Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes** — The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. [read more](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html)
+- **Financial services giant Voya discloses data breach affecting advisors** — American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [read more](https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/)
+- 5 CVEs flagged today (5 in active-exploitation KEV) — top: CVE-2026-142748 (– CVSS, 100% EPSS)
+
 ## 🔥 Top stories
 
 ### 1. ServiceNow warns of AI Platform zero-day exploited in attacks
