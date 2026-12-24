@@ -4,6 +4,20 @@
 
 *Today's focus: active exploitation, incident response, and threat activity.*
 
+## 🕔 5pm recap
+
+*Didn't get through this morning? Here's the quick version — full detail is still below.*
+
+- **ServiceNow warns of AI Platform zero-day exploited in attacks** — ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [read more](https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/)
+- **ScyllaDB Cloud Breach Exposes Customer Data and Source Code** — A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. [read more](https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/)
+- **Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files** — The U.S. [read more](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
+- **CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day** — The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. [read more](https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/)
+- **Critical Trellix Vulnerabilities Linked to Zero-Day Attacks** — The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. [read more](https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/)
+- **Game marketplace itch.io discloses data breach affecting early users** — Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [read more](https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/)
+- **CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days** — The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. [read more](https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/)
+- **W3C resets all account passwords after hackers breach its systems** — The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [read more](https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/)
+- 5 CVEs flagged today (5 in active-exploitation KEV) — top: CVE-2025-29927 (– CVSS, 100% EPSS)
+
 ## 🔥 Top stories
 
 ### 1. ServiceNow warns of AI Platform zero-day exploited in attacks
