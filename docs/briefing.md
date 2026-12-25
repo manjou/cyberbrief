@@ -4,6 +4,20 @@
 
 *Today's focus: breaches, regulation, and compliance impact.*
 
+## 🕔 5pm recap
+
+*Didn't get through this morning? Here's the quick version — full detail is still below.*
+
+- **ScyllaDB Cloud Breach Exposes Customer Data and Source Code** — A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. [read more](https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/)
+- **Singapore healthcare data breach impacts 1.1 million people** — Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [read more](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/)
+- **KFC Japan warns of data breach affecting up to 17.45 million customers** — KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [read more](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/)
+- **Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files** — The U.S. [read more](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
+- **CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days** — The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. [read more](https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/)
+- **Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian** — Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. [read more](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html)
+- **PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers** — PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. [read more](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)
+- **PaperCut NG, MF servers targeted in AI-assisted zero-day attacks** — Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [read more](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/)
+- 5 CVEs flagged today (5 in active-exploitation KEV) — top: CVE-2025-29927 (– CVSS, 100% EPSS)
+
 ## 🔥 Top stories
 
 ### 1. ScyllaDB Cloud Breach Exposes Customer Data and Source Code
