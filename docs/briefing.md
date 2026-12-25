@@ -1,80 +1,66 @@
-# 🛡️ CyberBrief — SOC — Thursday, 24 December 2026
+# 🛡️ CyberBrief — GRC — Friday, 25 December 2026
 
 *Your daily security briefing, ranked by real-world urgency (KEV → EPSS → CVSS), explained for humans.*
 
-*Today's focus: active exploitation, incident response, and threat activity.*
-
-## 🕔 5pm recap
-
-*Didn't get through this morning? Here's the quick version — full detail is still below.*
-
-- **ServiceNow warns of AI Platform zero-day exploited in attacks** — ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [read more](https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/)
-- **ScyllaDB Cloud Breach Exposes Customer Data and Source Code** — A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. [read more](https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/)
-- **Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files** — The U.S. [read more](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
-- **CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day** — The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. [read more](https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/)
-- **Critical Trellix Vulnerabilities Linked to Zero-Day Attacks** — The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. [read more](https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/)
-- **Game marketplace itch.io discloses data breach affecting early users** — Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [read more](https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/)
-- **CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days** — The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. [read more](https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/)
-- **W3C resets all account passwords after hackers breach its systems** — The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [read more](https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/)
-- 5 CVEs flagged today (5 in active-exploitation KEV) — top: CVE-2025-29927 (– CVSS, 100% EPSS)
+*Today's focus: breaches, regulation, and compliance impact.*
 
 ## 🔥 Top stories
 
-### 1. ServiceNow warns of AI Platform zero-day exploited in attacks
-*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/)
-
-ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild.
-
-> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
-
-### 2. ScyllaDB Cloud Breach Exposes Customer Data and Source Code
+### 1. ScyllaDB Cloud Breach Exposes Customer Data and Source Code
 *SecurityWeek* — [read more](https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/)
 
 A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments.
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.23 Cloud services security
 
-### 3. Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files
+### 2. Singapore healthcare data breach impacts 1.1 million people
+*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/)
+
+Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack.
+
+> 📋 **ISO 27001:** A.5.34 Privacy and protection of PII
+
+### 3. KFC Japan warns of data breach affecting up to 17.45 million customers
+*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/)
+
+KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users.
+
+> 📋 **ISO 27001:** A.5.19 Supplier relationships, A.5.34 Privacy and protection of PII
+
+### 4. Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files
 *The Hacker News* — [read more](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
 
 The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.17 Authentication information
 
-### 4. CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day
-*SecurityWeek* — [read more](https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/)
-
-The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances.
-
-> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
-
-### 5. Critical Trellix Vulnerabilities Linked to Zero-Day Attacks
-*SecurityWeek* — [read more](https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/)
-
-The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived.
-
-> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.23 Cloud services security
-
-### 6. Game marketplace itch.io discloses data breach affecting early users
-*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/)
-
-Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server.
-
-> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.34 Privacy and protection of PII
-
-### 7. CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days
+### 5. CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days
 *SecurityWeek* — [read more](https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/)
 
 The vulnerabilities could allow attackers to create administrator accounts and use them to access the application.
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
 
-### 8. W3C resets all account passwords after hackers breach its systems
-*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/)
+### 6. Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian
+*The Hacker News* — [read more](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html)
 
-The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code.
+Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job
 
-> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.34 Privacy and protection of PII
+> 📋 **ISO 27001:** A.8.7 Protection against malware, A.8.2 Privileged access rights
+
+### 7. PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers
+*The Hacker News* — [read more](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)
+
+PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about
+
+> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.23 Cloud services security
+
+### 8. PaperCut NG, MF servers targeted in AI-assisted zero-day attacks
+*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/)
+
+Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers.
+
+> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
 
 ## 🚨 CVEs that matter today
 
@@ -82,9 +68,9 @@ The World Wide Web Consortium (W3C) disclosed a security breach that exposed acc
 |-----|--------------|------|------|------------|
 | **CVE-2025-29927** | Vercel Next.js Improper Authorization Vulnerability | – | 100% | ⚠️ YES (KEV) |
 | **CVE-2022-0342** | Zyxel Multiple Firewalls Improper Authentication Vulnerability | – | 100% | ⚠️ YES (KEV) |
-| **CVE-2026-105519** | Microsoft Windows Improper Resolution of Path Equivalence Vulnerability | – | 99% | ⚠️ YES (KEV) |
 | **CVE-2025-4123** | Grafana Cross-Site Scripting and Open Redirect Vulnerability | – | 99% | ⚠️ YES (KEV) |
-| **CVE-2026-123903** | Broadcom VMware vCenter Server Improper Authentication Vulnerability | – | 86% | ⚠️ YES (KEV) |
+| **CVE-2026-123903** | Broadcom VMware vCenter Server Improper Authentication Vulnerability | – | 84% | ⚠️ YES (KEV) |
+| **CVE-2026-145705** | Microsoft Windows Out-of-bounds Read Vulnerability | – | 81% | ⚠️ YES (KEV) |
 
 ## 📖 Jargon decoder
 
