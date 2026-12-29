@@ -1,66 +1,66 @@
-# 🛡️ CyberBrief — SOC — Monday, 28 December 2026
+# 🛡️ CyberBrief — GRC — Tuesday, 29 December 2026
 
 *Your daily security briefing, ranked by real-world urgency (KEV → EPSS → CVSS), explained for humans.*
 
-*Today's focus: active exploitation, incident response, and threat activity.*
+*Today's focus: breaches, regulation, and compliance impact.*
 
 ## 🔥 Top stories
 
-### 1. Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled
+### 1. Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages
+*The Hacker News* — [read more](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)
+
+A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,
+
+> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.19 Supplier relationships
+
+### 2. Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers
+*The Hacker News* — [read more](https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html)
+
+Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. "Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances," the company said in an update. "Hosted instances are all patched and show no evidence of
+
+> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
+
+### 3. Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code
+*The Hacker News* — [read more](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)
+
+Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external
+
+> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
+
+### 4. Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled
 *The Hacker News* — [read more](https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html)
 
 A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
 
-### 2. PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks
-*SecurityWeek* — [read more](https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/)
+### 5. ⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More
+*The Hacker News* — [read more](https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html)
 
-PaperCut recommends disconnecting servers from the internet until patches are released on December 28.
+Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
 
-### 3. Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved
-*The Hacker News* — [read more](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)
+### 6. PaperCut Rolls Out Patches for Exploited Zero-Days
+*SecurityWeek* — [read more](https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/)
 
-An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,
+PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution.
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.23 Cloud services security
 
-### 4. Mistral AI Discloses Security Breach Affecting Vibe Users
-*SecurityWeek* — [read more](https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/)
+### 7. Citrix discloses breach, urges customers to rotate credentials
+*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/)
 
-An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories.
+Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys.
 
-> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
+> 📋 **ISO 27001:** A.5.23 Cloud services security, A.5.17 Authentication information
 
-### 5. Backdoor in Debian Linux
-*Schneier on Security* — [read more](https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html)
+### 8. HaloPSA urges self-hosted users to go offline amid zero-day attacks
+*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/)
 
-Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code.
-
-> 📋 **ISO 27001:** A.8.7 Protection against malware
-
-### 6. Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026
-*SecurityWeek* — [read more](https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/)
-
-Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces.
-
-> 📋 **ISO 27001:** A.5.34 Privacy and protection of PII
-
-### 7. [UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen
-*CERT-Bund (DE)* — [read more](https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3588)
-
-Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um Informationen offenzulegen, Ressourcen- oder Speicherverwaltungsfehler zu verursachen, Denial-of-Service-Zustände auszulösen oder andere, nicht näher spezifizierte Angriffe durchzuführen.
+Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available.
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
-
-### 8. Vodafone data breach exposes banking details of some UK customers
-*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/)
-
-Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.
-
-> 📋 **ISO 27001:** A.5.34 Privacy and protection of PII
 
 ## 🚨 CVEs that matter today
 
@@ -74,11 +74,12 @@ Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, p
 
 ## 📖 Jargon decoder
 
+- **CVSS** — Common Vulnerability Scoring System — rates how bad a vulnerability *could* be (0-10). High CVSS does not mean anyone is actually exploiting it.
+- **CVE** — Common Vulnerabilities and Exposures — the global ID system for security flaws, e.g. CVE-2026-12345.
 - **RCE** — Remote Code Execution — the worst-case flaw: an attacker runs their own code on your system over the network.
 - **zero-day** — A vulnerability attackers exploit before the vendor has released a patch — defenders start at zero days of warning.
 - **KEV** — CISA's Known Exploited Vulnerabilities catalog — CVEs confirmed to be abused by attackers in the real world. If it's in KEV, patching it jumps to the top of the list.
 - **EPSS** — Exploit Prediction Scoring System — a 0-100% probability that a CVE will be exploited in the next 30 days. Better prioritization signal than CVSS alone.
-- **CVSS** — Common Vulnerability Scoring System — rates how bad a vulnerability *could* be (0-10). High CVSS does not mean anyone is actually exploiting it.
 
 <sub>Sources unavailable this run: AI explanations (HTTPError)</sub>
 
