@@ -4,6 +4,20 @@
 
 *Today's focus: breaches, regulation, and compliance impact.*
 
+## 🕔 5pm recap
+
+*Didn't get through this morning? Here's the quick version — full detail is still below.*
+
+- **Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages** — A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. [read more](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)
+- **Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers** — Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. [read more](https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html)
+- **Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code** — Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. [read more](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)
+- **Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled** — A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. [read more](https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html)
+- **⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More** — Cover up the first half of a few stories this week and try to guess how the attackers got in. [read more](https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html)
+- **PaperCut Rolls Out Patches for Exploited Zero-Days** — PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. [read more](https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/)
+- **Citrix discloses breach, urges customers to rotate credentials** — Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [read more](https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/)
+- **HaloPSA urges self-hosted users to go offline amid zero-day attacks** — Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [read more](https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/)
+- 5 CVEs flagged today (5 in active-exploitation KEV) — top: CVE-2022-0342 (– CVSS, 100% EPSS)
+
 ## 🔥 Top stories
 
 ### 1. Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages
