@@ -4,6 +4,20 @@
 
 *Today's focus: network infrastructure — a lighter refresh day.*
 
+## 🕔 5pm recap
+
+*Didn't get through this morning? Here's the quick version — full detail is still below.*
+
+- **CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach** — The U.S. [read more](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
+- **Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages** — A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. [read more](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)
+- **PaperCut patches seven flaws exploited in zero-day attacks** — PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [read more](https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/)
+- **Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code** — Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. [read more](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)
+- **Oscar Health Data Breaches Impact 8.1 Million People** — Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. [read more](https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/)
+- **Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers** — Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. [read more](https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html)
+- **PaperCut Rolls Out Patches for Exploited Zero-Days** — PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. [read more](https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/)
+- **New BunkerBuster Linux kernel flaw lets attackers bypass firewalls** — A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [read more](https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/)
+- 5 CVEs flagged today (5 in active-exploitation KEV) — top: CVE-2026-142383 (– CVSS, 78% EPSS)
+
 ## 🔥 Top stories
 
 ### 1. CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach
