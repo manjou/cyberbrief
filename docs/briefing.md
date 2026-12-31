@@ -4,6 +4,20 @@
 
 *Today's focus: active exploitation, incident response, and threat activity.*
 
+## 🕔 5pm recap
+
+*Didn't get through this morning? Here's the quick version — full detail is still below.*
+
+- **CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut** — The U.S. [read more](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html)
+- **In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor** — Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. [read more](https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/)
+- **CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach** — The U.S. [read more](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
+- **Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft** — Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. [read more](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)
+- **Critical ByteDance AI Agent Vulnerability Exploited in Attacks** — The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. [read more](https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/)
+- **Oscar Health Data Breaches Impact 8.1 Million People** — Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. [read more](https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/)
+- **Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds** — A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. [read more](https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html)
+- **Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls** — UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. [read more](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html)
+- 5 CVEs flagged today (5 in active-exploitation KEV) — top: CVE-2026-125615 (– CVSS, 82% EPSS)
+
 ## 🔥 Top stories
 
 ### 1. CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut
