@@ -1,90 +1,76 @@
-# 🛡️ CyberBrief — Net+ — Wednesday, 30 December 2026
+# 🛡️ CyberBrief — SOC — Thursday, 31 December 2026
 
 *Your daily security briefing, ranked by real-world urgency (KEV → EPSS → CVSS), explained for humans.*
 
-*Today's focus: network infrastructure — a lighter refresh day.*
-
-## 🕔 5pm recap
-
-*Didn't get through this morning? Here's the quick version — full detail is still below.*
-
-- **CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach** — The U.S. [read more](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
-- **Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages** — A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. [read more](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)
-- **PaperCut patches seven flaws exploited in zero-day attacks** — PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [read more](https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/)
-- **Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code** — Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. [read more](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)
-- **Oscar Health Data Breaches Impact 8.1 Million People** — Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. [read more](https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/)
-- **Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers** — Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. [read more](https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html)
-- **PaperCut Rolls Out Patches for Exploited Zero-Days** — PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. [read more](https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/)
-- **New BunkerBuster Linux kernel flaw lets attackers bypass firewalls** — A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [read more](https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/)
-- 5 CVEs flagged today (5 in active-exploitation KEV) — top: CVE-2026-142383 (– CVSS, 78% EPSS)
+*Today's focus: active exploitation, incident response, and threat activity.*
 
 ## 🔥 Top stories
 
-### 1. CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach
+### 1. CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut
+*The Hacker News* — [read more](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html)
+
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An
+
+> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.23 Cloud services security
+
+### 2. In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor
+*SecurityWeek* — [read more](https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/)
+
+Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards.
+
+> 📋 **ISO 27001:** A.8.7 Protection against malware, A.8.8 Management of technical vulnerabilities
+
+### 3. CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach
 *The Hacker News* — [read more](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
 
 The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.23 Cloud services security
 
-### 2. Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages
-*The Hacker News* — [read more](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)
+### 4. Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft
+*The Hacker News* — [read more](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)
 
-A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,
+Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or
+
+> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.24 Incident management planning
+
+### 5. Critical ByteDance AI Agent Vulnerability Exploited in Attacks
+*SecurityWeek* — [read more](https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/)
+
+The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM.
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.19 Supplier relationships
 
-### 3. PaperCut patches seven flaws exploited in zero-day attacks
-*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/)
-
-PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers.
-
-> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.34 Privacy and protection of PII
-
-### 4. Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code
-*The Hacker News* — [read more](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)
-
-Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external
-
-> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
-
-### 5. Oscar Health Data Breaches Impact 8.1 Million People
+### 6. Oscar Health Data Breaches Impact 8.1 Million People
 *SecurityWeek* — [read more](https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/)
 
 Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents.
 
 > 📋 **ISO 27001:** A.5.34 Privacy and protection of PII, A.5.24 Incident management planning
 
-### 6. Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers
-*The Hacker News* — [read more](https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html)
+### 7. Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds
+*The Hacker News* — [read more](https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html)
 
-Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. "Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances," the company said in an update. "Hosted instances are all patched and show no evidence of
+A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by
 
-> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities
+> 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.17 Authentication information
 
-### 7. PaperCut Rolls Out Patches for Exploited Zero-Days
-*SecurityWeek* — [read more](https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/)
+### 8. Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls
+*The Hacker News* — [read more](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html)
 
-PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution.
+UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the
 
 > 📋 **ISO 27001:** A.8.8 Management of technical vulnerabilities, A.5.23 Cloud services security
-
-### 8. New BunkerBuster Linux kernel flaw lets attackers bypass firewalls
-*BleepingComputer* — [read more](https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/)
-
-A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access.
-
-> 📋 **ISO 27001:** A.8.20 Networks security
 
 ## 🚨 CVEs that matter today
 
 | CVE | Why it ranks | CVSS | EPSS | Exploited? |
 |-----|--------------|------|------|------------|
-| **CVE-2026-142383** | Fortinet FortiWeb Path Traversal Vulnerability | – | 78% | ⚠️ YES (KEV) |
-| **CVE-2022-0342** | Zyxel Multiple Firewalls Improper Authentication Vulnerability | – | 100% | ⚠️ YES (KEV) |
-| **CVE-2025-29927** | Vercel Next.js Improper Authorization Vulnerability | – | 99% | ⚠️ YES (KEV) |
-| **CVE-2025-4123** | Grafana Cross-Site Scripting and Open Redirect Vulnerability | – | 99% | ⚠️ YES (KEV) |
 | **CVE-2026-125615** | Six Apart Movable Type OS Command Injection Vulnerability | – | 82% | ⚠️ YES (KEV) |
+| **CVE-2020-15175** | Teclib GLPI Files or Directories Accessible to External Parties Vulnerability | – | 70% | ⚠️ YES (KEV) |
+| **CVE-2026-154269** | Drupal Core Missing Authorization Vulnerability | – | 24% | ⚠️ YES (KEV) |
+| **CVE-2026-139968** | Six Apart Movable Type Code Injection Vulnerability | – | 9% | ⚠️ YES (KEV) |
+| **CVE-2026-151754** | Barracuda Email Security Gateway OS Command Injection Vulnerability | – | 7% | ⚠️ YES (KEV) |
 
 ## 📖 Jargon decoder
 
