@@ -4,6 +4,20 @@
 
 *Today's focus: breaches, regulation, and compliance impact.*
 
+## 🕔 5pm recap
+
+*Didn't get through this morning? Here's the quick version — full detail is still below.*
+
+- **ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories** — Some of the software showing up in this week's crime reports is stuff you'd happily pay for. [read more](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
+- **Vail Resorts data breach exposed personal info of 8.9 million guests** — Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [read more](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/)
+- **ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks** — ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. [read more](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)
+- **Zoho confirms data breach after hackers compromise employee accounts** — Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [read more](https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/)
+- **Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft** — Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. [read more](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)
+- **CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut** — The U.S. [read more](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html)
+- **Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets** — Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. [read more](https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html)
+- **In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor** — Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. [read more](https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/)
+- 5 CVEs flagged today (5 in active-exploitation KEV) — top: CVE-2026-125615 (– CVSS, 82% EPSS)
+
 ## 🔥 Top stories
 
 ### 1. ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories
